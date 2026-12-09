@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            font-weight: bold;
+        }
+        .radio-label {
+            font-weight: normal;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <div class="form-group">
+            <label for="fullname">Enter full name</label><br>
+            <input type="text" id="fullname" name="fullname" placeholder="John Doe" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Enter your email</label><br>
+            <input type="email" id="email" name="email" placeholder="xyz@gmail.com" required>
+        </div>
+
+        <div class="form-group">
+            <label for="password">Enter your password</label><br>
+            <input type="password" id="password" name="password" placeholder="34567gui9" required>
+        </div>
+
+        <div class="form-group">
+            <label for="resume">Upload resume</label><br>
+            <input type="file" id="resume" name="resume" required>
+        </div>
+
+        <div class="form-group">
+            <label for="subject">Choose your subject</label><br>
+            <select id="subject" name="subject">
+                <option value="cse">CSE</option>
+                <option value="ai-ml">AI/ML</option>
+                <option value="cybersecurity">Cybersecurity</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Select your gender</label><br>
+            <input type="radio" id="male" name="gender" value="male" required>
+            <label for="male" class="radio-label">Male</label>
+
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female" class="radio-label">Female</label>
+
+            <input type="radio" id="others" name="gender" value="others">
+            <label for="others" class="radio-label">Others</label>
+        </div>
+
+        <div class="form-group">
+            <label for="indian">Are you Indian?</label><br>
+            <input type="checkbox" id="indian" name="indian">
+        </div>
+
+        <div class="form-group">
+            <label for="color">Choose your favourite colour</label><br>
+            <input type="color" id="color" name="color">
+        </div>
+
+        <div class="form-group">
+            <label for="dob">Date of birth</label><br>
+            <input type="date" id="dob" name="dob">
+        </div>
+
+        <div class="form-group">
+            <label for="passport">Upload your passport image</label><br>
+            <input type="file" id="passport" name="passport" accept="image/*">
+        </div>
+
+        <div class="form-group">
+            <label for="linkedin">Upload your LinkedIn link</label><br>
+            <input type="url" id="linkedin" name="linkedin" placeholder="https://linkedin.com/in/...">
+        </div>
+
+        <div class="form-group">
+            <label for="feedback">Feedback</label><br>
+            <textarea id="feedback" name="feedback" rows="4" cols="30" placeholder="Enter your feedback"></textarea>
+        </div>
+
+        <button type="submit"><b>Submit</b></button>
+    </form>
+</body>
+</html>
