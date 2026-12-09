@@ -4,12 +4,11 @@ A collection of beginner-friendly web development projects created during my MER
 
 Projects
 
-No.| Project| Description
-1| News Page| Basic HTML news webpage
-2| Timetable| HTML timetable
-3| Form| HTML form
-4| Card| Simple card design using HTML and CSS
-5| List| HTML list webpage
+1. News Page - Basic HTML news webpage
+2. Timetable - HTML timetable
+3. Form - HTML form
+4. Card - Simple card design using HTML and CSS
+5. List - HTML list 
 
 Technologies Used
 
